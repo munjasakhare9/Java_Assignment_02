@@ -13,7 +13,9 @@ public class Program1 {
 		System.out.println("Is Exist :: " + f1.exists());
 		System.out.println("Length of file :: " + f1.length());
 		System.out.println("File name :: " + f1.getName());
-		System.out.println("Can file read :: " + f1.canWrite());
-		// f1.delete();
+		System.out.println("Can file write :: " + f1.canWrite());
+		System.out.println("Can file read :: "+f1.canRead());
+		
+		// f1.delete()
 	}
 }
